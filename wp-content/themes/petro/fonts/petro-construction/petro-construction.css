@@ -5,8 +5,8 @@
  * -------------------------- */
 @font-face {
   font-family: 'petro-counstruction-webfont';
-  src: url("https://collersky.github.io/Auwelltiersteel/wp-content/themes/petro/fonts/petro-construction/petro-webfont.eot?51534236");
-  src: url("https://collersky.github.io/Auwelltiersteel/wp-content/themes/petro/fonts/petro-construction/petro-webfont.eot?51534236#iefix") format("embedded-opentype"), url("https://collersky.github.io/Auwelltiersteel/wp-content/themes/petro/fonts/petro-construction/petro-webfont.woff2?51534236") format("woff2"), url("https://collersky.github.io/Auwelltiersteel/wp-content/themes/petro/fonts/petro-construction/petro-webfont.woff?51534236") format("woff"), url("https://collersky.github.io/Auwelltiersteel/wp-content/themes/petro/fonts/petro-construction/petro-webfont.ttf?51534236") format("truetype"), url("https://collersky.github.io/Auwelltiersteel/wp-content/themes/petro/fonts/petro-construction/petro-webfont.svg?51534236#petro-webfont") format("svg");
+  src: url("https://auwelltiersteel.netlify.app/wp-content/themes/petro/fonts/petro-construction/petro-webfont.eot?51534236");
+  src: url("https://auwelltiersteel.netlify.app/wp-content/themes/petro/fonts/petro-construction/petro-webfont.eot?51534236#iefix") format("embedded-opentype"), url("https://auwelltiersteel.netlify.app/wp-content/themes/petro/fonts/petro-construction/petro-webfont.woff2?51534236") format("woff2"), url("https://auwelltiersteel.netlify.app/wp-content/themes/petro/fonts/petro-construction/petro-webfont.woff?51534236") format("woff"), url("https://auwelltiersteel.netlify.app/wp-content/themes/petro/fonts/petro-construction/petro-webfont.ttf?51534236") format("truetype"), url("https://auwelltiersteel.netlify.app/wp-content/themes/petro/fonts/petro-construction/petro-webfont.svg?51534236#petro-webfont") format("svg");
   font-weight: normal;
   font-style: normal; 
 }

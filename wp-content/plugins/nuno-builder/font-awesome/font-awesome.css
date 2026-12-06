@@ -6,11 +6,11 @@
  * -------------------------- */
 @font-face {
   font-family: 'FontAwesome';
-  src: url('https://collersky.github.io/Auwelltiersteel/wp-content/plugins/nuno-builder//font-awesome/fontawesome-webfont.eot?v=4.7.0');
-  src: url('https://collersky.github.io/Auwelltiersteel/wp-content/plugins/nuno-builder//font-awesome/fontawesome-webfont.eot#iefix&v=4.7.0') format('embedded-opentype'),
-   url('https://collersky.github.io/Auwelltiersteel/wp-content/plugins/nuno-builder//font-awesome/fontawesome-webfont.woff2?v=4.7.0') format('woff2'),
-   url('https://collersky.github.io/Auwelltiersteel/wp-content/plugins/nuno-builder//font-awesome/fontawesome-webfont.woff?v=4.7.0') format('woff'),
-   url('https://collersky.github.io/Auwelltiersteel/wp-content/plugins/nuno-builder//font-awesome/fontawesome-webfont.ttf?v=4.7.0') format('truetype');
+  src: url('https://auwelltiersteel.netlify.app/wp-content/plugins/nuno-builder//font-awesome/fontawesome-webfont.eot?v=4.7.0');
+  src: url('https://auwelltiersteel.netlify.app/wp-content/plugins/nuno-builder//font-awesome/fontawesome-webfont.eot#iefix&v=4.7.0') format('embedded-opentype'),
+   url('https://auwelltiersteel.netlify.app/wp-content/plugins/nuno-builder//font-awesome/fontawesome-webfont.woff2?v=4.7.0') format('woff2'),
+   url('https://auwelltiersteel.netlify.app/wp-content/plugins/nuno-builder//font-awesome/fontawesome-webfont.woff?v=4.7.0') format('woff'),
+   url('https://auwelltiersteel.netlify.app/wp-content/plugins/nuno-builder//font-awesome/fontawesome-webfont.ttf?v=4.7.0') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
